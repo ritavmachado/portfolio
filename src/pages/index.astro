@@ -1,0 +1,48 @@
+---
+const title = 'Rita Machado — Portfolio';
+const description = 'Portfolio de Rita Machado. Novo site em construção.';
+---
+
+<!doctype html>
+<html lang="pt-PT">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="description" content={description} />
+		<title>{title}</title>
+	</head>
+	<body>
+		<main>
+			<h1>Rita Machado</h1>
+			<p>Novo portfolio em construção.</p>
+		</main>
+	</body>
+</html>
+
+<style>
+	:root {
+		color-scheme: light dark;
+		font-family: system-ui, sans-serif;
+	}
+	body {
+		margin: 0;
+	}
+	main {
+		min-height: 100svh;
+		display: grid;
+		place-content: center;
+		gap: 0.5rem;
+		padding: 1.5rem;
+		box-sizing: border-box;
+		text-align: center;
+	}
+	h1 {
+		margin: 0;
+		font-size: clamp(2rem, 8vw, 4rem);
+	}
+	p {
+		margin: 0;
+	}
+</style>
